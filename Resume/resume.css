@@ -1,0 +1,109 @@
+.heading{
+    /* background-color: rgb(129, 218, 231);    */
+        display: flex;   
+}
+#info1{
+    font-size: 45px;
+    line-height:50%;
+}
+#info2{
+    /* font-size: 30px; */
+}
+#info3{
+    /* line-height:50%; */
+    font-size: 17px;
+    line-height: 1.2; 
+}
+pre{
+    font-size: 17px;
+    line-height: 1.2; 
+}
+
+.sub-heading{
+    padding-left:30px; 
+    background-color: rgb(129, 218, 231);
+    float: left;
+    width: 50%;
+}
+
+.contact{
+    list-style-type: none;
+    padding-right:30px;
+}
+img{
+    width: 20px; 
+    height: 20px; 
+    vertical-align: middle;     
+    margin-right: 5px; 
+}
+body {
+    margin: 0;
+    padding: 0;
+}
+a{
+    color: rgb(0, 0, 0); 
+    text-decoration: none;
+}
+a:hover{
+    color: rgb(34, 17, 120); 
+    text-decoration: underline;
+}
+
+h1,li {  
+    color: #202020; 
+    font-family:"Trebuchet MS", sans-serif;
+    font-style: normal;
+    font-weight: bold;
+    text-decoration: none; 
+    font-size: 43pt; 
+    line-height: 25px;
+}
+
+h4 {
+    color: #202020; 
+    font-family:Verdana, sans-serif;
+    font-style: normal; 
+    font-weight: bold; 
+    text-decoration: none; 
+    font-size: 15.5pt; 
+    
+}
+
+h3 {
+    color: #202020; 
+    font-family:Verdana, sans-serif;
+    font-style: normal; 
+    font-weight: bold; 
+    text-decoration: none; 
+    font-size: 15.5pt; 
+    padding-left: 30px;
+}
+.summary{
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 20px;
+    padding-bottom: 30px;
+    font-size: 17px;
+    line-height: 1.2; 
+}
+.vertical-line {
+    position: absolute;
+    left: 50%; 
+    top: 220px;
+    height: 100vh; 
+    width: 3px; 
+    border-radius: 10px;
+    background-color: black; 
+    transform: translateX(-50%); 
+}
+#line1{
+    
+        border: 0;           /* Removes default border */
+        border-top: 3px solid black;  /* Sets the thickness of the line */
+        width: 47%;          /* Adjusts the length of the line */
+        margin: 20px auto;   /* Centers the line */
+        margin-left: 0;          /* Aligns the line to the left side */
+        margin-right: auto;      /* Prevents any margin on the right */
+        margin-top: 20px;        /* Optional: Adjusts the spacing from the content above */
+        margin-bottom: 20px;
+}

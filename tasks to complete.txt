@@ -1,0 +1,24 @@
+Design a Resume
+Design Class timetable
+Design Vertical Nav Bar
+Design Horizontal Nav Bar
+Design colour gradient table with exact match of the colour
+Design image gallery without responsive
+Design own restaurant application
+Design own music player
+Clone any Ecommerce Website with responsive
+Design Sign in form
+Design Signup or Registration From
+Design Hamburger Menu
+Design Gallery with Responsive
+
+
+
+
+
+
+user:kaushi
+pass:8wSxmT7ECMcT74We
+
+
+mongodb+srv://kaushi:8wSxmT7ECMcT74We@main.8caar.mongodb.net/?retryWrites=true&w=majority&appName=main
